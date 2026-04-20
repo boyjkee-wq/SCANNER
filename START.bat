@@ -1,0 +1,1 @@
+.\scanner.exe -mode privkey -bits 248-256 -R -e -t 2 -i .\hash160.bin

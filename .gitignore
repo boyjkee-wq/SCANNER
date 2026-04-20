@@ -1,0 +1,14 @@
+.gocache/
+
+# Local scan outputs and generated target databases
+Found.txt
+*.bin
+
+# Local review notes
+BUG_INFO.txt
+code_review.txt
+
+# Built binaries
+*.exe
+dist/
+build/
