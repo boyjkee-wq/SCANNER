@@ -69,7 +69,7 @@ Scan a private-key bit range randomly:
 Derive one known mnemonic over paths:
 
 ```powershell
-.\scanner.exe -mode mnemonic -mnemonic "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about" -pp .\pathlist_btc.txt -i .\targets.bin
+.\scanner.exe -mode mnemonic -mnemonic "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about" -pp .\pathlist.txt -i .\targets.bin
 ```
 
 ### Input Format
@@ -446,20 +446,20 @@ Found.txt
 .\scanner.exe `
   -mode mnemonic `
   -mnemonic "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about" `
-  -pp .\pathlist_btc.txt `
+  -pp .\pathlist.txt `
   -i .\btc.txt
 ```
 
 Генерировать 12-словные фразы:
 
 ```powershell
-.\scanner.exe -mode mnemonic -bits 128 -pp .\pathlist_btc.txt -i .\btc.txt
+.\scanner.exe -mode mnemonic -bits 128 -pp .\pathlist.txt -i .\btc.txt
 ```
 
 Генерировать 24-словные фразы:
 
 ```powershell
-.\scanner.exe -mode mnemonic -bits 256 -pp .\pathlist_btc.txt -i .\btc_hashes.bin
+.\scanner.exe -mode mnemonic -bits 256 -pp .\pathlist.txt -i .\btc_hashes.bin
 ```
 
 ### Privkey
